@@ -30,7 +30,7 @@ const C = {
 // ---- OPTIONAL: paste your Formspree form ID here to receive signups by email.
 // Get one free at formspree.io (create a form -> copy the ID like "xyzabcde").
 // Leave blank and signups still work on-screen; they just won't email you.
-const FORMSPREE_ID = "";
+const FORMSPREE_ID = "xrpgzqrk";
 
 const SERVICES = [
   { icon: UtensilsCrossed, label: "Food", copy: "Their favorite meal, ordered from here and delivered to their door tonight." },
