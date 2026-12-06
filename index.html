@@ -442,12 +442,7 @@
   function closeModal(){ modal.hidden=true; }
 
   document.querySelectorAll('[data-auth]').forEach(function(el){
-    el.addEventListener('click',function(e){
-      e.preventDefault();
-      var kind=el.getAttribute('data-auth');
-      if(kind==='guest'){ openModal('login'); liveNote.hidden=false; liveNote.textContent='Guest mode goes live at launch — you’ll be able to browse and order without an account.'; }
-      else openModal(kind);
-    });
+    el.addEventListener('click',function(e){ e.preventDefault(); window.location.href='https://app.trysethu.com'; });
   });
 
   document.getElementById('auth-x').addEventListener('click',closeModal);
